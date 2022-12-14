@@ -6,7 +6,7 @@ Reload (Filecoin To IPFS):
 * cid-Discover (IPFS): Rebuilder will check if the data content available on the IPFS gateway 
 * Auto-Rebuild: once the lost data cid is found, the auto-rebuild process will trigger and reload data from storage provider to the target IPFS gateway.
 
-### Work to be done:
+**Work to be done**
 
 - Auto-replica: if the current count of replicas is below a threshold of 3/5, the auto-replica process will be triggered, and the cost will be deducted from the perpetual smart contract for the deal cost to store on replica storage providers. 
 
